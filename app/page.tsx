@@ -123,9 +123,7 @@ export default async function Home() {
                   background:'#0c0c14',border:'1px solid #1c1c2e',borderRadius:'8px',
                   padding:'16px 20px',display:'flex',alignItems:'center',justifyContent:'space-between',
                   textDecoration:'none',transition:'all .15s',
-                }}
-                onMouseEnter={e=>(e.currentTarget as HTMLElement).style.borderColor='#d4a843'}
-                onMouseLeave={e=>(e.currentTarget as HTMLElement).style.borderColor='#1c1c2e'}>
+                }}>
                   <span style={{fontSize:'14px',color:'#c8c4bc',fontWeight:500}}>{s.secteur}</span>
                   <span style={{fontFamily:'"JetBrains Mono",monospace',fontSize:'11px',color:'#d4a843',fontWeight:700,background:'rgba(212,168,67,.08)',padding:'2px 8px',borderRadius:'99px'}}>
                     {s.cnt}

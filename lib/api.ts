@@ -20,22 +20,22 @@ export async function getTenders(params: {
   if (params.r)     sp.set('region', params.r)
   if (params.page)  sp.set('page', String(params.page))
   sp.set('limit', String(params.limit || 25))
-  const res = await fetch(`${API}/api/v1/tenders?${sp}`, { next: { revalidate: 60 } })
+  const res = await fetch(`${API}/api/v1/tenders?${sp}`, { cache: 'no-store' })
   return res.json()
 }
 
 export async function getTender(id: string): Promise<{ ok: boolean; tender: Tender }> {
-  const res = await fetch(`${API}/api/v1/tenders/${id}`, { next: { revalidate: 120 } })
+  const res = await fetch(`${API}/api/v1/tenders/${id}`, { cache: 'no-store' })
   return res.json()
 }
 
 export async function getStats() {
-  const res = await fetch(`${API}/api/v1/stats`, { next: { revalidate: 300 } })
+  const res = await fetch(`${API}/api/v1/stats`, { cache: 'no-store' })
   return res.json()
 }
 
 export async function getSecteurs(): Promise<{ secteur: string; cnt: number }[]> {
-  const res = await fetch(`${API}/api/v1/secteurs`, { next: { revalidate: 300 } })
+  const res = await fetch(`${API}/api/v1/secteurs`, { cache: 'no-store' })
   const d   = await res.json()
   return d.secteurs || []
 }

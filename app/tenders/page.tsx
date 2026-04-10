@@ -41,8 +41,7 @@ export default async function TendersPage({ searchParams }: Props) {
           <input name="q" defaultValue={searchParams.q} placeholder="Rechercher un marché…"
             style={{flex:1,minWidth:'200px',maxWidth:'340px',background:'#0c0c14',border:'1.5px solid #1c1c2e',borderRadius:'8px',padding:'10px 14px',color:'#f0ede8',fontSize:'14px',outline:'none'}}/>
           <select name="s" defaultValue={searchParams.s}
-            style={{width:'200px',background:'#0c0c14',border:'1.5px solid #1c1c2e',borderRadius:'8px',padding:'10px 14px',color:'#f0ede8',fontSize:'14px',outline:'none'}}
-            onChange={e=>{const f=e.target.form; if(f) f.submit()}}>
+            style={{width:'200px',background:'#0c0c14',border:'1.5px solid #1c1c2e',borderRadius:'8px',padding:'10px 14px',color:'#f0ede8',fontSize:'14px',outline:'none'}}>
             <option value="">Tous les secteurs</option>
             {secteurs.map(s => <option key={s.secteur} value={s.secteur}>{s.secteur} ({s.cnt})</option>)}
           </select>
