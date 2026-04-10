@@ -1,0 +1,8 @@
+{
+  "framework": "nextjs",
+  "buildCommand": "next build",
+  "outputDirectory": ".next",
+  "env": {
+    "API_URL": "https://web-production-b4ae4.up.railway.app"
+  }
+}
